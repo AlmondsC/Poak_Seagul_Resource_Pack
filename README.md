@@ -1,6 +1,6 @@
-# Poak_Seagul_Resource_Pack
+# Poak_Seagull_Resource_Pack
 and
-# Poak_Merry_Seagul_Resource_Pack (adds a Santa hat to feel the whimsey of the Holidays)
+# Poak_Merry_Seagull_Resource_Pack (adds a Santa hat to feel the whimsey of the Holidays)
 Visualy replaces Seaguls with Phantoms, Made for SBK S3 Crew,
 
 LICENSE:
